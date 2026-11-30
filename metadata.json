@@ -1,0 +1,6 @@
+{
+  "name": "Husk9 - Rio 2.0 AI",
+  "description": "Husk9 intelligent workspace powered by Rio 2.0 AI. Multimodal conversations, reasoning, code assistance, and creative tools.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
