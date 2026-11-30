@@ -5,6 +5,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/HUSKGENIX-AI/',
+    
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
